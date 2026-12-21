@@ -1,0 +1,229 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #172b27;
+  background: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+}
+
+.navbar {
+  height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+}
+
+.navbar h2 {
+  color: #126b52;
+  font-size: 21px;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 30px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #52615c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login {
+  border: none;
+  background: #126b52;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  padding: 80px 9%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(4, 35, 28, .85), rgba(4, 35, 28, .15)),
+    url('https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=1800')
+    center/cover;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #1b9672;
+  font-weight: 800;
+}
+
+.hero .eyebrow {
+  color: #a8e8ce;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(46px, 7vw, 76px);
+  line-height: 1.1;
+  margin: 22px 0;
+}
+
+.hero p {
+  max-width: 490px;
+  color: #e3eee9;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.explore-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 26px;
+  border-radius: 30px;
+  background: #d5f2df;
+  color: #126b52;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.destinations {
+  padding: 85px 8%;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 35px;
+}
+
+.section-heading h2,
+.journey h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.section-heading p,
+.journey p {
+  color: #74817c;
+}
+
+.see-all {
+  color: #126b52;
+  font-weight: 700;
+}
+
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.destination-card {
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .08);
+}
+
+.destination-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  padding: 22px;
+}
+
+.card-info span {
+  color: #1b9672;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.card-info h3 {
+  margin: 9px 0;
+  font-size: 21px;
+}
+
+.card-info p {
+  font-size: 13px;
+  color: #78837e;
+}
+
+.journey {
+  margin: 0 8% 80px;
+  padding: 65px 30px;
+  text-align: center;
+  background: #eef7f2;
+  border-radius: 24px;
+}
+
+footer {
+  padding: 45px 8%;
+  background: #102f27;
+  color: white;
+  text-align: center;
+}
+
+footer p {
+  margin: 12px 0;
+  color: #c4d9d0;
+}
+
+footer small {
+  color: #9cb4aa;
+}
+
+@media (max-width: 750px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar nav {
+    display: none;
+  }
+
+  .hero {
+    min-height: 500px;
+    padding: 55px 7%;
+  }
+
+  .destinations {
+    padding: 60px 6%;
+  }
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 28px;
+  }
+}
